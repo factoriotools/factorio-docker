@@ -100,7 +100,7 @@ latest_version=$(jq -r 'to_entries | map(select(.value.tags | contains(["latest"
 stable_version=$(jq -r 'to_entries | map(select(.value.tags | index("stable"))) | .[0].key' buildinfo.json)
 
 if [[ -n "$latest_version" ]]; then
-  latest_tags=$(jq -r ".\"$latest_version\".tags | map(select(. == \"latest\" or . == \"$latest_version\")) | join(\", \")" buildinfo.json | sed 's/"/`/g')
+  latest_tags=$(jq -r ".\"$latest_version\".tags | sort | join(\", \")" buildinfo.json | sed 's/"/`/g')
   readme_tags="${readme_tags}\n* \`${latest_tags}\`"
 fi
 

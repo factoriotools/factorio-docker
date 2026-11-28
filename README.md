@@ -6,7 +6,7 @@
 [中文](./README_zh_CN.md)
 
 <!-- start autogeneration tags -->
-* `latest, 2.1.25`
+* `2, 2.1, 2.1.25, latest, stable, stable-2.1.25`
 <!-- end autogeneration tags -->
 
 ## Tag descriptions
