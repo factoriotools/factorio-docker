@@ -5,6 +5,8 @@
 
 [English](./README.md)
 
+> 本项目最初 fork 自 [zopanix/docker_factorio_server](https://github.com/zopanix/docker_factorio_server)，此后已作为独立项目发展。
+
 <!-- start autogeneration tags -->
 * `2`, `2.0`, `2.0.55`, `latest`, `stable`, `stable-2.0.55`
 * `2.0.54`
