@@ -6,6 +6,19 @@ on:
   workflow_dispatch:
 
 jobs:
+  # GitHub disables scheduled workflows on forks by default (state disabled_fork) and
+  # can disable them after 60 days of repository inactivity. Re-enabling the workflow
+  # on every schedule tick keeps the cron from silently dying; see #635/#636.
+  keepalive:
+    if: github.event_name == 'schedule' && github.repository == 'factoriotools/factorio-docker'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Keep scheduled workflow enabled
+        run: |
+          gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/enable" >/dev/null
+
   check:
     runs-on: ubuntu-latest
     if: github.event_name != 'schedule' || github.repository == 'factoriotools/factorio-docker'
