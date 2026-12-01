@@ -3,12 +3,19 @@
     "sha256": "78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae",
     "sha256_arm64": "c10ab4008043713b6e37097850c69ff675acac7ab965e87d768ce46d0c1753fd",
     "tags": [
-      "latest",
       "stable",
       "stable-2.1.25",
       "2",
       "2.1",
       "2.1.25"
+    ]
+  },
+  "2.1.26": {
+    "sha256": "28f23a8eba5308a99b7c089307aa14a620ffdb575b6fe9fffbb36e071600795b",
+    "sha256_arm64": "c5cc631384a37de569d17761717b0d6c59f00d13da170db326e0d732b0f9410b",
+    "tags": [
+      "latest",
+      "2.1.26"
     ]
   }
 }
