@@ -55,7 +55,7 @@ https://factorio.com/download/sha256sums/" ]
   [ "$status" -eq 0 ]
   [ "$(jq -c '."2.0.77"' buildinfo.json)" = '{"sha256":"x64-2.0.77","tags":["stable","stable-2.0.77","2","2.0","2.0.77"]}' ]
   [ "$(jq -c '."2.1.24"' buildinfo.json)" = '{"sha256":"x64-2.1.24","sha256_arm64":"arm-2.1.24","tags":["latest","2","2.1","2.1.24"]}' ]
-  [ "$(readme_tags)" = '* `latest, 2.1.24`
+  [ "$(readme_tags)" = '* `2, 2.1, 2.1.24, latest`
 * `2, 2.0, 2.0.77, stable, stable-2.0.77`' ]
   [ "$(cat compose-args)" = "VERSION=2.0.77
 SHA256=x64-2.0.77
@@ -68,7 +68,7 @@ SHA256_ARM64=" ]
   [ "$status" -eq 0 ]
   [ "$(jq -c '."2.1.23".tags' buildinfo.json)" = '["stable","stable-2.1.23","2","2.1","2.1.23"]' ]
   [ "$(jq -c '."2.1.24".tags' buildinfo.json)" = '["latest","2.1.24"]' ]
-  [ "$(readme_tags)" = '* `latest, 2.1.24`
+  [ "$(readme_tags)" = '* `2.1.24, latest`
 * `2, 2.1, 2.1.23, stable, stable-2.1.23`' ]
   [ "$(sed -n 3p compose-args)" = "SHA256_ARM64=arm-2.1.23" ]
 }
@@ -78,7 +78,7 @@ SHA256_ARM64=" ]
   run bash "$UPDATE"
   [ "$status" -eq 0 ]
   [ "$(jq -c . buildinfo.json)" = '{"2.1.24":{"sha256":"x64-2.1.24","sha256_arm64":"arm-2.1.24","tags":["latest","stable","stable-2.1.24","2","2.1","2.1.24"]}}' ]
-  [ "$(readme_tags)" = '* `latest, 2.1.24`' ]
+  [ "$(readme_tags)" = '* `2, 2.1, 2.1.24, latest, stable, stable-2.1.24`' ]
 }
 
 @test "an update commits, moves the latest tag and pushes" {
