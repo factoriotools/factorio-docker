@@ -6,9 +6,9 @@ services:
       args:
         # Check buildinfo.json for supported versions and SHAs
         # https://github.com/factoriotools/factorio-docker/blob/master/buildinfo.json
-        - VERSION=2.1.25
-        - SHA256=78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae
-        - SHA256_ARM64=c10ab4008043713b6e37097850c69ff675acac7ab965e87d768ce46d0c1753fd
+        - VERSION=2.1.28
+        - SHA256=5f207455970c4cfb9eee40c258c08122c7544a2b1f2bcf9d02bb94d901c33cbb
+        - SHA256_ARM64=6bae145cd0b43396a913be4c62f8e0d6b5a9a15fc4b90f169c76f962e5840fab
     ports:
       - "34197:34197/udp"
       - "27015:27015/tcp"
